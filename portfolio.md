@@ -8,7 +8,7 @@ stack:
 languages: [JavaScript]
 types: [frontend, tool, game, web-scraping]
 priority: 6
-status: active
+status: finished
 start_date: 2025-04
 end_date: 2025-05
 ---
