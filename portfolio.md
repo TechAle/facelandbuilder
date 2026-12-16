@@ -2,7 +2,7 @@
 name: "FaceLand: catalogo oggetti"
 tagline: Cercare gli oggetti di un gioco, senza API
 description: Strumento statico in JavaScript che estrae il catalogo degli oggetti dal bundle del gioco e permette di filtrarlo per rarità, livello, drop e statistiche, con un builder per confrontare le combinazioni.
-highlight: Dati estratti dal bundle · web scraping
+highlight: Estrazione dal bundle · filtri · nessun backend
 stack:
   linguaggi: [JavaScript]
 types: [frontend, tool, game, web-scraping]
